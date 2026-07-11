@@ -1,0 +1,7 @@
+# Ignore AI models, virtual environments, and OS logs
+*.bin
+*.gguf
+node_modules/
+.env
+__pycache__/
+.vscode/
